@@ -1,6 +1,4 @@
-import os
-from dotenv import load_dotenv
+BOT_TOKEN = "8639977956:AAHCUrEDL7lJVVMl0SxkFeqWYPkDoT1iuEM"
 
-load_dotenv()
-
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+RAW_GROUP_ID = -1003797440484  # grupo antigo (orders_raw)
+MANAGEMENT_GROUP_ID = -5289177612  # grupo novo (gestão)
